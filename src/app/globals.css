@@ -984,8 +984,8 @@ body {
   flex-wrap: wrap;
   align-items: center;
   justify-content: flex-start;
-  gap: 0.55rem 0.6rem;
-  margin-bottom: 1.34rem;
+  gap: 0.95rem 0.85rem;
+  margin-bottom: 0.94rem;
   width: 100%;
   max-width: 100%;
   box-sizing: border-box;
@@ -1013,7 +1013,7 @@ body {
 }
 
 .services-step .next-btn {
-  margin-top: 2rem;
+  margin-top: 1.6rem;
   margin-right: -0.6rem;
 }
 

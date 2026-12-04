@@ -74,10 +74,10 @@ export default function Home() {
         <div className="footer-divider"></div>
         <div className="footer-logo">
           <Image
-            src="/chitkala-logo.svg"
+            src="/Studio Chitkala Wordmark with tagline.png"
             alt="Studio Chitkala"
-            width={800}
-            height={256}
+            width={2192}
+            height={972}
             className="footer-logo-img"
           />
         </div>
