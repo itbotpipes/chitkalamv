@@ -14,7 +14,7 @@ export default function HeroFaceBR() {
   const wantsToHideRef = useRef(false);
 
   // Use 3000ms to let it play fully to the end
-  const GIF_DURATION = 3000;
+  const GIF_DURATION = 3200;
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const startGif = useCallback(() => {

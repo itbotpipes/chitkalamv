@@ -296,7 +296,7 @@ body {
   height: 123%;
   object-fit: contain;
   z-index: 3;
-  transition: opacity 0.1s ease;
+  transition: none;
   transform: translateZ(0);
   -webkit-transform: translateZ(0);
   backface-visibility: hidden;
@@ -3737,14 +3737,15 @@ body {
   .policy-header {
     padding: 1.2rem 1.25rem;
   }
+
   .policy-content {
     padding: 2.5rem 1.25rem;
   }
+
   .policy-title {
     font-size: 2rem;
   }
 }
-
 
 /* ===== Privacy Policy & Terms of Service Pages ===== */
 .policy-page {
@@ -3883,10 +3884,119 @@ body {
   .policy-header {
     padding: 1.2rem 1.25rem;
   }
+
   .policy-content {
     padding: 2.5rem 1.25rem;
   }
+
   .policy-title {
     font-size: 2rem;
+  }
+}
+
+/* ========================================================================= */
+/* LARGE DISPLAYS / 1920x1080+ SCALING                                      */
+/* ========================================================================= */
+@media (min-width: 1600px) {
+  .navbar {
+    max-width: 100%;
+    padding: 7.2vh 14vw 0 12.7vw;
+  }
+
+  .logo-container {
+    margin-top: var(--logo-y, 0.4rem);
+    margin-left: var(--logo-x, 2rem);
+    gap: 2px;
+  }
+
+  .logo-image,
+  .logo-container img {
+    height: 82px !important;
+    width: auto !important;
+  }
+
+  .logo-subtitle {
+    font-size: 10.2px;
+  }
+
+  .nav-links {
+    gap: 4rem;
+    margin: 1.5rem 0 0 0;
+  }
+
+  .nav-links li a {
+    font-size: 1.5rem;
+  }
+
+  .hero-face,
+  .hero-face-tl,
+  .hero-face-tr,
+  .hero-face-br {
+    width: clamp(220px, 26vh, 330px);
+  }
+
+  .hero-face-bl {
+    width: clamp(240px, 28vh, 360px);
+  }
+
+  .hand-flowers-container {
+    width: calc(clamp(135px, 33.5vh, 420px) * var(--hand-scale, 1));
+    transform: translateY(calc(6vh + var(--hand-y, 0rem)));
+  }
+
+  .hero-bottom-text-container {
+    transform: translateY(calc(33.5vh * 0.98 + 22px));
+  }
+
+  .hero-bottom-text-scroller {
+    font-size: clamp(95px, 6vw, 130px);
+  }
+
+  .flower-ticket {
+    width: clamp(110px, 7.32vw, 175px) !important;
+    transform: translateY(12px) scale(calc(var(--ticket-scale, 1) * 0.92)) translateZ(0) !important;
+  }
+
+  .flower-ticket.enlarged-ticket {
+    width: clamp(135px, 9.08vw, 220px) !important;
+  }
+
+  .flower-ticket.visible {
+    transform: translateY(0) scale(var(--ticket-scale, 1)) translateZ(0) !important;
+  }
+
+  .ticket-name {
+    font-size: 1.64rem !important;
+    margin-bottom: 0.3rem;
+  }
+
+  .ticket-quote {
+    font-size: clamp(1.65rem, 1.7vw, 1.15rem);
+    margin-top: 0.3rem;
+  }
+
+  .flower-ticket.ticket-blue-lotus {
+    top: -36.2% !important;
+    left: 12.9% !important;
+  }
+
+  .flower-ticket.ticket-lotus {
+    top: 0.7% !important;
+    left: 114.8% !important;
+  }
+
+  .flower-ticket.ticket-mango-blossom {
+    top: 54.2% !important;
+    left: 94.1% !important;
+  }
+
+  .flower-ticket.ticket-jasmine {
+    top: 7.9% !important;
+    left: -60.4% !important;
+  }
+
+  .flower-ticket.ticket-ashoka {
+    top: 49.4% !important;
+    left: -45.9% !important;
   }
 }
