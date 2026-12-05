@@ -3920,12 +3920,12 @@ body {
   }
 
   .nav-links {
-    gap: 4rem;
+    gap: 3.25rem;
     margin: 1.5rem 0 0 0;
   }
 
   .nav-links li a {
-    font-size: 1.5rem;
+    font-size: 1.25rem;
   }
 
   .hero-face,
@@ -3966,12 +3966,12 @@ body {
   }
 
   .ticket-name {
-    font-size: 1.64rem !important;
+    font-size: 1.25rem !important;
     margin-bottom: 0.3rem;
   }
 
   .ticket-quote {
-    font-size: clamp(1.65rem, 1.7vw, 1.15rem);
+    font-size: 1.25rem !important;
     margin-top: 0.3rem;
   }
 
@@ -3992,11 +3992,16 @@ body {
 
   .flower-ticket.ticket-jasmine {
     top: 7.9% !important;
-    left: -60.4% !important;
+    left: -72% !important;
   }
 
   .flower-ticket.ticket-ashoka {
     top: 49.4% !important;
     left: -45.9% !important;
+  }
+
+  .scroll-text-section {
+    min-height: 50vh;
+    padding: 7rem 0;
   }
 }
